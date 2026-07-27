@@ -1,13 +1,8 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/0TF-sG1f)
-# Live Code 1 - Set 1
-
-_Live Code 1 ini dibuat guna mengevaluasi pembelajaran pada Hacktiv8 Comprehensive Data Analytics Program khususnya pada konsep SQL._
-
----
+--- SQL-Exercise2---
 
 ## Objectives
 
-*Live Code 1* ini dibuat dengan tujuan sebagai berikut:
+Tugas ini dibuat dengan tujuan sebagai berikut:
 
 - Mampu melakukan pengambilan data dari SQL.
 - Mampu menerapkan query dasar SQL.
@@ -140,9 +135,7 @@ Anda adalah seorang Data Analyst di sebuah perusahaan e-commerce bernama **Berli
 
 ## Instructions
 
-1. Live Code ini dikerjakan dalam format ***.sql***.
-
-2. Isi file harus mengikuti format dibawah ini :
+Isi file harus mengikuti format dibawah ini :
     - Perkenalan
       Student harus menuliskan nama dan batch pada awal file.
     - Jawaban
@@ -163,8 +156,8 @@ Anda adalah seorang Data Analyst di sebuah perusahaan e-commerce bernama **Berli
         --Nomor 2
         SELECT DISTINCT(row) FROM table_x as t;
         ```
-
-3. Pada Live Code ini, Anda akan menggunakan dataset yang harus Anda masukkan ke dalam PostgreSQL Anda. Petunjuk : 
+        
+Anda akan menggunakan dataset yang harus Anda masukkan ke dalam PostgreSQL Anda. Petunjuk : 
     1. Buka file `ddl.sql` yang ada pada repository ini.
     2. Salin sintaks yang ada di file `ddl.sql` ke dalam PgAdmin. Lalu jalankan sintaksnya.
     3. Pada tahap ini, seharusnya akan terbentuk 4 buah table yaitu `orders`, `order_items`, `users`, dan `products`.
@@ -174,36 +167,3 @@ Anda adalah seorang Data Analyst di sebuah perusahaan e-commerce bernama **Berli
         - Anda dapat menggunakan sintaks yang berada pada file `dml.sql` yang ada pada repository ini.
         - Pastikan untuk terlebih dahulu menuliskan path (bagian `FROM`) sebelum Anda menjalankan sintaks ini.
     7. Anda tidak perlu mengupload dataset ke dalam repository tugas.
-
----
-
-## Submission
-
-- Simpan assignment Live Code 1 ini dengan format : `CODA_P0LC1_<nama-student>.sql`. Misal : `CODA_P0LC1_fahmi_iman.sql`.
-
-- Push Assignment yang telah Anda buat ke repository tugas GitHub Classroom Anda.
-
-- Contoh bentuk repository :
-  ```
-  P0-LC1-Set-1/fahmi-iman
-  |
-  ├── ddl.sql
-  ├── dml.sql
-  ├── CODA_P0LC1_fahmi_iman.sql
-  └── README.md
-
----
-
-## Rubrics
-
-| Rubric | Description | Score |
-| --- | --- | --- |
-| Ketepatan Queries | Penulisan query yang tepat dan menghasilkan output yang sesuai dengan pertanyaan yang diberikan | 24 pts (3 each) |
-| Runs Perfectly | Tidak ada error ketika menjalankan file `.sql` | 5 pts |
-| Readability | Penulisan query dalam file `.sql` sesuai dengan ketentuan | 5 pts |
-
----
-
-```
-Total Points : 34
-```
